@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Ruth Soans</title>
+  <meta name="description" content="A birthday memory website made with love for Ruth Soans.">
+  <meta property="og:title" content="Happy Birthday Ruth Soans">
+  <meta property="og:description" content="A collection of moments, memories, and birthday wishes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="RUTH Birthday/20230828_214136.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee:wght@400&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-shape bg-shape-a" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-b" aria-hidden="true"></div>
+
+  <header class="hero section reveal">
+    <p class="eyebrow">Birthday Gift Website</p>
+    <h1>Happy Birthday <span>Ruth Soans</span></h1>
+    <p class="hero-copy">A little digital celebration made from our favorite memories. Every photo here is a reminder of your light, laughter, and love.</p>
+    <a class="cta" href="#gallery">Jump to Memories</a>
+  </header>
+
+  <main>
+    <section class="message section reveal" id="message">
+      <h2>A Note For You</h2>
+      <p>Happy Birthday, Ruth Soans! Today is all about your smile, your kindness, and the beautiful memories you create wherever you go. Every photo and moment here is a small reminder of how special you are. Wishing you a year full of laughter, love, adventure, and dreams coming true. You deserve the happiest birthday and the brightest year ahead.</p>
+    </section>
+
+    <section class="featured section reveal" id="featured">
+      <div class="section-head">
+        <h2>Featured Memories</h2>
+        <p>Handpicked moments across the years.</p>
+      </div>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="timeline section reveal" id="timeline">
+      <div class="section-head">
+        <h2>Our Timeline</h2>
+        <p>Moments from 2020 to 2023.</p>
+      </div>
+      <div class="timeline-list" id="timelineList"></div>
+    </section>
+
+    <section class="gallery section reveal" id="gallery">
+      <div class="section-head">
+        <h2>Photo Gallery</h2>
+        <p>Tap any memory to view it full size.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="videos section reveal" id="videos">
+      <div class="section-head">
+        <h2>Video Moments</h2>
+        <p>Two clips, one big smile.</p>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <section class="closing section reveal">
+      <h2>To More Beautiful Memories</h2>
+      <p>May this year bring you the kind of joy that stays with you forever. Happy Birthday once again.</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-btn close" id="closeLightbox" aria-label="Close image">X</button>
+    <button class="lightbox-btn prev" id="prevImage" aria-label="Previous image">&#10094;</button>
+    <img id="lightboxImage" alt="Expanded memory">
+    <button class="lightbox-btn next" id="nextImage" aria-label="Next image">&#10095;</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
